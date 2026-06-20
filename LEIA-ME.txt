@@ -1,0 +1,217 @@
+═══════════════════════════════════════════════════════════════
+  🛒 MERCADO FÁCIL - Sistema de Supermercado Online Completo
+═══════════════════════════════════════════════════════════════
+
+📋 DESCRIÇÃO
+────────────
+Sistema completo de supermercado online com duas áreas integradas:
+• Área do Cliente (index.html) - Para compras
+• Área Administrativa (index2.html) - Para gestão do mercado
+
+═══════════════════════════════════════════════════════════════
+🚀 COMO USAR
+═══════════════════════════════════════════════════════════════
+
+1️⃣ ÁREA DO CLIENTE (index.html)
+─────────────────────────────────
+• Abra o arquivo index.html no navegador
+• Navegue pelo catálogo de produtos
+• Use as categorias para filtrar
+• Busque produtos em tempo real
+• Adicione produtos aos favoritos (coração)
+• Adicione produtos ao carrinho
+• Aplique cupons de desconto:
+  - BEMVINDO10 (10% de desconto)
+  - MERCADO20 (R$ 20 de desconto)
+• Finalize a compra preenchendo dados e forma de pagamento
+• Acompanhe pedidos no histórico
+
+2️⃣ ÁREA ADMINISTRATIVA (index2.html)
+──────────────────────────────────────
+• Abra o arquivo index2.html no navegador
+• Faça login com:
+  Usuário: admin
+  Senha: admin123
+• Acesse as funcionalidades:
+
+📊 DASHBOARD
+  - Visualize receitas (hoje, semana, mês, ano)
+  - Acompanhe pedidos e clientes
+  - Veja produtos vendidos
+  - Ticket médio e lucro simulado
+  - Gráficos em tempo real
+
+📦 GESTÃO DE PEDIDOS
+  - Visualize todos os pedidos
+  - Altere status (Recebido → Em Separação → Enviado → Entregue)
+  - Busque pedidos específicos
+  - Visualize detalhes completos
+
+📋 GESTÃO DE ESTOQUE
+  - Cadastre novos produtos
+  - Edite produtos existentes
+  - Acompanhe alertas de estoque baixo
+  - Controle quantidade e estoque mínimo
+
+👥 GESTÃO DE CLIENTES
+  - Visualize todos os clientes
+  - Ranking dos melhores clientes
+  - Acompanhe compras e total gasto
+
+📈 RELATÓRIOS
+  - Relatórios diário, semanal, mensal e anual
+  - Gráficos de receita por mês
+  - Categorias mais vendidas
+
+🎮 SIMULADOR AUTOMÁTICO
+  - Inicie simulação (pedidos a cada 60s)
+  - Gere pedidos teste
+  - Limpe pedidos
+  - Restaure estoque
+
+🖥️ MONITOR DO SISTEMA
+  - Diagnóstico completo
+  - Quantidade de pedidos, produtos, estoque
+  - Receita total
+  - Última atualização
+
+═══════════════════════════════════════════════════════════════
+🔄 SINCRONIZAÇÃO AUTOMÁTICA
+═══════════════════════════════════════════════════════════════
+
+O sistema sincroniza automaticamente entre as duas áreas:
+
+✓ Pedidos realizados na área do cliente aparecem IMEDIATAMENTE no painel admin
+✓ Estoque é atualizado automaticamente após cada venda
+✓ Faturamento é calculado em tempo real
+✓ Gráficos e relatórios atualizam automaticamente
+✓ Sistema usa window.addEventListener("storage") para sincronização
+✓ Dashboard atualiza a cada 1 segundo (setInterval)
+
+═══════════════════════════════════════════════════════════════
+💾 BANCO DE DADOS (LocalStorage)
+═══════════════════════════════════════════════════════════════
+
+O sistema utiliza LocalStorage como banco de dados local:
+
+• mercadoFacilPedidos - Todos os pedidos realizados
+• mercadoFacilProdutos - Catálogo de 30 produtos
+• mercadoFacilEstoque - Controle de estoque
+• mercadoFacilClientes - Base de clientes cadastrados
+• mercadoFacilConfiguracoes - Cupons e configurações
+• mercadoFacilTema - Preferência de tema (claro/escuro)
+• mercadoFacilFavoritos - Produtos favoritos
+• mercadoFacilCarrinho - Carrinho de compras
+
+═══════════════════════════════════════════════════════════════
+🎨 RECURSOS
+═══════════════════════════════════════════════════════════════
+
+✓ Design moderno e profissional
+✓ Tema claro e escuro (salva preferência)
+✓ Canvas animado com partículas e linhas conectadas
+✓ Efeito parallax com movimento do mouse
+✓ Animações suaves (Fade In, Slide Up, Zoom, Bounce)
+✓ Sistema de notificações Toast
+✓ Totalmente responsivo (celular, tablet, desktop)
+✓ Tratamento de erros completo (try/catch)
+✓ Nunca exibe tela branca ou erros fatais
+
+═══════════════════════════════════════════════════════════════
+📦 PRODUTOS INCLUÍDOS
+═══════════════════════════════════════════════════════════════
+
+🍎 Frutas: Maçã, Banana, Laranja, Morango, Uva
+🥕 Legumes: Tomate, Cenoura, Batata, Cebola, Alface, Arroz, Feijão, Açúcar
+🥛 Laticínios: Leite, Queijo, Iogurte, Manteiga
+🥩 Carnes: Peito de Frango, Carne Moída
+🍞 Padaria: Pão Francês, Bolo de Chocolate
+🥤 Bebidas: Café, Suco, Refrigerante, Água
+🧹 Limpeza: Detergente, Sabão em Pó
+🧴 Higiene: Shampoo, Pasta de Dente, Papel Higiênico
+
+═══════════════════════════════════════════════════════════════
+🎯 CUPONS DE DESCONTO
+═══════════════════════════════════════════════════════════════
+
+• BEMVINDO10 - 10% de desconto (percentual)
+• MERCADO20 - R$ 20 de desconto (fixo)
+
+═══════════════════════════════════════════════════════════════
+🔧 SIMULADOR AUTOMÁTICO
+═══════════════════════════════════════════════════════════════
+
+Clientes aleatórios:
+• João Silva, Maria Oliveira, Pedro Santos, Ana Souza
+• Rafael Lima, Fernanda Costa, Lucas Alves, Camila Rocha
+
+Formas de pagamento:
+• PIX, Crédito, Débito, Boleto
+
+Valor dos pedidos: R$ 20 a R$ 500
+
+═══════════════════════════════════════════════════════════════
+⚠️ OBSERVAÇÕES IMPORTANTES
+═══════════════════════════════════════════════════════════════
+
+1. NÃO é necessário instalar nada
+2. NÃO precisa de internet (funciona offline)
+3. NÃO precisa de backend, API ou banco de dados
+4. Apenas abra os arquivos HTML no navegador
+5. Os dados são salvos automaticamente no LocalStorage
+6. Para resetar dados, limpe o cache do navegador
+
+═══════════════════════════════════════════════════════════════
+📱 RESPONSIVIDADE
+═══════════════════════════════════════════════════════════════
+
+Funciona perfeitamente em:
+✓ Celulares
+✓ Tablets
+✓ Notebooks
+✓ Desktops
+
+═══════════════════════════════════════════════════════════════
+🛠️ TECNOLOGIAS UTILIZADAS
+═══════════════════════════════════════════════════════════════
+
+• HTML5
+• CSS3 (com variáveis e animações)
+• JavaScript Vanilla (sem frameworks)
+• LocalStorage API
+• Canvas API (gráficos e animações)
+
+═══════════════════════════════════════════════════════════════
+📊 ESTRUTURA DE PEDIDO
+═══════════════════════════════════════════════════════════════
+
+Cada pedido contém:
+{
+  id: número único,
+  cliente: nome do cliente,
+  telefone: telefone,
+  endereco: endereço de entrega,
+  pagamento: forma de pagamento,
+  produtos: array de produtos,
+  subtotal: valor dos produtos,
+  frete: valor do frete,
+  total: valor total,
+  status: "Recebido" | "Em Separação" | "Enviado" | "Entregue" | "Cancelado",
+  data: data do pedido,
+  hora: hora do pedido
+}
+
+═══════════════════════════════════════════════════════════════
+✅ PRONTO PARA USAR!
+═══════════════════════════════════════════════════════════════
+
+Basta abrir os arquivos HTML no seu navegador preferido:
+• Chrome
+• Firefox
+• Edge
+• Safari
+
+Não precisa de servidor, internet ou instalação!
+100% funcional e offline.
+
+═══════════════════════════════════════════════════════════════
